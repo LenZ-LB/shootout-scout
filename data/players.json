@@ -44658,6 +44658,44 @@
     "vs_goalie": {}
   },
   {
+    "id": 8480196,
+    "name": "Jacob Bryson",
+    "team": "DET",
+    "number": 78,
+    "active": true,
+    "career": [
+      0,
+      0
+    ],
+    "seasons": {
+      "20202021": [
+        0,
+        0
+      ],
+      "20212022": [
+        0,
+        0
+      ],
+      "20222023": [
+        0,
+        0
+      ],
+      "20232024": [
+        0,
+        0
+      ],
+      "20242025": [
+        0,
+        0
+      ],
+      "20252026": [
+        0,
+        0
+      ]
+    },
+    "vs_goalie": {}
+  },
+  {
     "id": 8480220,
     "name": "Noah Cates",
     "team": "PHI",
@@ -45418,44 +45456,6 @@
     "vs_goalie": {}
   },
   {
-    "id": 8480879,
-    "name": "Jacob Bernard-Docker",
-    "team": "DET",
-    "number": 25,
-    "active": true,
-    "career": [
-      0,
-      0
-    ],
-    "seasons": {
-      "20202021": [
-        0,
-        0
-      ],
-      "20212022": [
-        0,
-        0
-      ],
-      "20222023": [
-        0,
-        0
-      ],
-      "20232024": [
-        0,
-        0
-      ],
-      "20242025": [
-        0,
-        0
-      ],
-      "20252026": [
-        0,
-        0
-      ]
-    },
-    "vs_goalie": {}
-  },
-  {
     "id": 8480891,
     "name": "Michael Kesselring",
     "team": "SJS",
@@ -45893,6 +45893,19 @@
         0
       ]
     },
+    "vs_goalie": {}
+  },
+  {
+    "id": 8481163,
+    "name": "Chase Wouters",
+    "team": "VAN",
+    "number": 21,
+    "active": true,
+    "career": [
+      0,
+      0
+    ],
+    "seasons": {},
     "vs_goalie": {}
   },
   {
@@ -47446,6 +47459,32 @@
     "vs_goalie": {}
   },
   {
+    "id": 8482172,
+    "name": "Landon Slaggert",
+    "team": "CHI",
+    "number": 84,
+    "active": true,
+    "career": [
+      0,
+      0
+    ],
+    "seasons": {
+      "20232024": [
+        0,
+        0
+      ],
+      "20242025": [
+        0,
+        0
+      ],
+      "20252026": [
+        0,
+        0
+      ]
+    },
+    "vs_goalie": {}
+  },
+  {
     "id": 8482176,
     "name": "Wyatt Kaiser",
     "team": "CHI",
@@ -47680,6 +47719,19 @@
         0
       ]
     },
+    "vs_goalie": {}
+  },
+  {
+    "id": 8482518,
+    "name": "Lucas Mercuri",
+    "team": "TBL",
+    "number": 75,
+    "active": true,
+    "career": [
+      0,
+      0
+    ],
+    "seasons": {},
     "vs_goalie": {}
   },
   {
@@ -49442,19 +49494,6 @@
     "name": "Jonathan Castagna",
     "team": "CGY",
     "number": 38,
-    "active": true,
-    "career": [
-      0,
-      0
-    ],
-    "seasons": {},
-    "vs_goalie": {}
-  },
-  {
-    "id": 8484201,
-    "name": "Nico Myatovic",
-    "team": "ANA",
-    "number": 48,
     "active": true,
     "career": [
       0,
