@@ -37844,48 +37844,6 @@
     }
   },
   {
-    "id": 8481704,
-    "name": "Juuso Parssinen",
-    "team": "NYR",
-    "number": 71,
-    "active": true,
-    "career": [
-      0,
-      1
-    ],
-    "seasons": {
-      "20222023": [
-        0,
-        1
-      ],
-      "20232024": [
-        0,
-        0
-      ],
-      "20242025": [
-        0,
-        0
-      ],
-      "20252026": [
-        0,
-        0
-      ]
-    },
-    "vs_goalie": {},
-    "shot_types": {
-      "wrist": [
-        0,
-        1
-      ]
-    },
-    "by_round": {
-      "6": [
-        0,
-        1
-      ]
-    }
-  },
-  {
     "id": 8481721,
     "name": "Arseny Gritsyuk",
     "team": "NJD",
@@ -38328,6 +38286,52 @@
         0,
         1
       ]
+    }
+  },
+  {
+    "id": 8483455,
+    "name": "Isaac Howard",
+    "team": "EDM",
+    "number": 53,
+    "active": true,
+    "career": [
+      0,
+      1
+    ],
+    "seasons": {
+      "20252026": [
+        0,
+        1
+      ]
+    },
+    "vs_goalie": {
+      "Dustin Wolf": [
+        0,
+        1
+      ]
+    },
+    "vs_goalie_shots": {
+      "Dustin Wolf": {
+        "wrist": [
+          0,
+          1
+        ]
+      }
+    },
+    "shot_types": {
+      "wrist": [
+        0,
+        1
+      ]
+    },
+    "by_round": {
+      "5": [
+        0,
+        1
+      ]
+    },
+    "miss_reasons": {
+      "above-crossbar": 1
     }
   },
   {
@@ -48135,19 +48139,6 @@
     "vs_goalie": {}
   },
   {
-    "id": 8482806,
-    "name": "William Trudeau",
-    "team": "NSH",
-    "number": 85,
-    "active": true,
-    "career": [
-      0,
-      0
-    ],
-    "seasons": {},
-    "vs_goalie": {}
-  },
-  {
     "id": 8482807,
     "name": "Ethan Del Mastro",
     "team": "CHI",
@@ -49438,28 +49429,6 @@
       0
     ],
     "seasons": {
-      "20252026": [
-        0,
-        0
-      ]
-    },
-    "vs_goalie": {}
-  },
-  {
-    "id": 8484149,
-    "name": "Gavin Brindley",
-    "team": "COL",
-    "number": 54,
-    "active": true,
-    "career": [
-      0,
-      0
-    ],
-    "seasons": {
-      "20232024": [
-        0,
-        0
-      ],
       "20252026": [
         0,
         0
@@ -116453,6 +116422,47 @@
     }
   },
   {
+    "id": 8481704,
+    "name": "Juuso Parssinen",
+    "team": "",
+    "active": false,
+    "career": [
+      0,
+      1
+    ],
+    "seasons": {
+      "20222023": [
+        0,
+        1
+      ],
+      "20232024": [
+        0,
+        0
+      ],
+      "20242025": [
+        0,
+        0
+      ],
+      "20252026": [
+        0,
+        0
+      ]
+    },
+    "vs_goalie": {},
+    "shot_types": {
+      "wrist": [
+        0,
+        1
+      ]
+    },
+    "by_round": {
+      "6": [
+        0,
+        1
+      ]
+    }
+  },
+  {
     "id": 8484203,
     "name": "Bradly Nadeau",
     "team": "",
@@ -116583,51 +116593,6 @@
         1,
         1
       ]
-    }
-  },
-  {
-    "id": 8483455,
-    "name": "Isaac Howard",
-    "team": "",
-    "active": false,
-    "career": [
-      0,
-      1
-    ],
-    "seasons": {
-      "20252026": [
-        0,
-        1
-      ]
-    },
-    "vs_goalie": {
-      "Dustin Wolf": [
-        0,
-        1
-      ]
-    },
-    "vs_goalie_shots": {
-      "Dustin Wolf": {
-        "wrist": [
-          0,
-          1
-        ]
-      }
-    },
-    "shot_types": {
-      "wrist": [
-        0,
-        1
-      ]
-    },
-    "by_round": {
-      "5": [
-        0,
-        1
-      ]
-    },
-    "miss_reasons": {
-      "above-crossbar": 1
     }
   },
   {

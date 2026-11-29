@@ -3466,41 +3466,6 @@
     }
   },
   {
-    "id": 8481529,
-    "name": "Trent Miner",
-    "team": "COL",
-    "number": 50,
-    "active": true,
-    "stopped": 2,
-    "faced": 3,
-    "wins": 0,
-    "losses": 1,
-    "record": "0 W \u2013 1 L in career shootouts",
-    "shots_by_type": {
-      "wrist": [
-        2,
-        3
-      ]
-    },
-    "by_round": {
-      "1": [
-        0,
-        1
-      ],
-      "2": [
-        1,
-        1
-      ],
-      "3": [
-        1,
-        1
-      ]
-    },
-    "miss_reasons": {
-      "wide-left": 1
-    }
-  },
-  {
     "id": 8481551,
     "name": "Colten Ellis",
     "team": "BUF",
@@ -4216,6 +4181,18 @@
     "miss_reasons": {
       "wide-left": 1
     }
+  },
+  {
+    "id": 8483532,
+    "name": "Clay Stevenson",
+    "team": "WSH",
+    "number": 33,
+    "active": true,
+    "stopped": 0,
+    "faced": 0,
+    "wins": 0,
+    "losses": 0,
+    "record": "0 W \u2013 0 L in career shootouts"
   },
   {
     "id": 8483548,
@@ -16108,6 +16085,40 @@
         0,
         1
       ]
+    }
+  },
+  {
+    "id": 8481529,
+    "name": "Trent Miner",
+    "team": "",
+    "active": false,
+    "stopped": 2,
+    "faced": 3,
+    "wins": 0,
+    "losses": 1,
+    "record": "0 W \u2013 1 L in career shootouts",
+    "shots_by_type": {
+      "wrist": [
+        2,
+        3
+      ]
+    },
+    "by_round": {
+      "1": [
+        0,
+        1
+      ],
+      "2": [
+        1,
+        1
+      ],
+      "3": [
+        1,
+        1
+      ]
+    },
+    "miss_reasons": {
+      "wide-left": 1
     }
   },
   {
