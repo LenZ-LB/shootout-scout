@@ -31995,6 +31995,76 @@
     }
   },
   {
+    "id": 8482125,
+    "name": "Alexander Holtz",
+    "team": "VGK",
+    "number": 10,
+    "active": true,
+    "career": [
+      0,
+      3
+    ],
+    "seasons": {
+      "20212022": [
+        0,
+        1
+      ],
+      "20222023": [
+        0,
+        0
+      ],
+      "20232024": [
+        0,
+        0
+      ],
+      "20242025": [
+        0,
+        1
+      ],
+      "20252026": [
+        0,
+        1
+      ]
+    },
+    "vs_goalie": {
+      "Scott Wedgewood": [
+        0,
+        1
+      ]
+    },
+    "vs_goalie_shots": {
+      "Scott Wedgewood": {
+        "wrist": [
+          0,
+          1
+        ]
+      }
+    },
+    "shot_types": {
+      "wrist": [
+        0,
+        3
+      ]
+    },
+    "by_round": {
+      "2": [
+        0,
+        1
+      ],
+      "5": [
+        0,
+        1
+      ],
+      "4": [
+        0,
+        1
+      ]
+    },
+    "miss_reasons": {
+      "wide-right": 1
+    }
+  },
+  {
     "id": 8482155,
     "name": "Alex Laferriere",
     "team": "LAK",
@@ -36838,6 +36908,63 @@
     }
   },
   {
+    "id": 8479423,
+    "name": "Alex Nylander",
+    "team": "CGY",
+    "number": 93,
+    "active": true,
+    "career": [
+      0,
+      1
+    ],
+    "seasons": {
+      "20162017": [
+        0,
+        0
+      ],
+      "20172018": [
+        0,
+        0
+      ],
+      "20182019": [
+        0,
+        0
+      ],
+      "20192020": [
+        0,
+        0
+      ],
+      "20222023": [
+        0,
+        0
+      ],
+      "20232024": [
+        0,
+        1
+      ],
+      "20242025": [
+        0,
+        0
+      ]
+    },
+    "vs_goalie": {},
+    "shot_types": {
+      "wrist": [
+        0,
+        1
+      ]
+    },
+    "by_round": {
+      "4": [
+        0,
+        1
+      ]
+    },
+    "miss_reasons": {
+      "wide-right": 1
+    }
+  },
+  {
     "id": 8479992,
     "name": "Michael Rasmussen",
     "team": "DET",
@@ -38200,57 +38327,6 @@
     "by_round": {
       "4": [
         1,
-        1
-      ]
-    }
-  },
-  {
-    "id": 8483512,
-    "name": "Matt Savoie",
-    "team": "EDM",
-    "number": 22,
-    "active": true,
-    "career": [
-      0,
-      1
-    ],
-    "seasons": {
-      "20232024": [
-        0,
-        0
-      ],
-      "20242025": [
-        0,
-        0
-      ],
-      "20252026": [
-        0,
-        1
-      ]
-    },
-    "vs_goalie": {
-      "Dustin Wolf": [
-        0,
-        1
-      ]
-    },
-    "vs_goalie_shots": {
-      "Dustin Wolf": {
-        "wrist": [
-          0,
-          1
-        ]
-      }
-    },
-    "shot_types": {
-      "wrist": [
-        0,
-        1
-      ]
-    },
-    "by_round": {
-      "6": [
-        0,
         1
       ]
     }
@@ -40826,6 +40902,56 @@
         0
       ],
       "20242025": [
+        0,
+        0
+      ],
+      "20252026": [
+        0,
+        0
+      ]
+    },
+    "vs_goalie": {}
+  },
+  {
+    "id": 8477320,
+    "name": "Anton Blidh",
+    "team": "NYR",
+    "number": 25,
+    "active": true,
+    "career": [
+      0,
+      0
+    ],
+    "seasons": {
+      "20162017": [
+        0,
+        0
+      ],
+      "20172018": [
+        0,
+        0
+      ],
+      "20182019": [
+        0,
+        0
+      ],
+      "20192020": [
+        0,
+        0
+      ],
+      "20202021": [
+        0,
+        0
+      ],
+      "20212022": [
+        0,
+        0
+      ],
+      "20222023": [
+        0,
+        0
+      ],
+      "20232024": [
         0,
         0
       ],
@@ -46623,28 +46749,6 @@
     "vs_goalie": {}
   },
   {
-    "id": 8481720,
-    "name": "Nick Abruzzese",
-    "team": "TBL",
-    "number": 80,
-    "active": true,
-    "career": [
-      0,
-      0
-    ],
-    "seasons": {
-      "20212022": [
-        0,
-        0
-      ],
-      "20222023": [
-        0,
-        0
-      ]
-    },
-    "vs_goalie": {}
-  },
-  {
     "id": 8481725,
     "name": "Elmer Soderblom",
     "team": "PIT",
@@ -48288,6 +48392,24 @@
     "vs_goalie": {}
   },
   {
+    "id": 8482993,
+    "name": "Avery Hayes",
+    "team": "PIT",
+    "number": 85,
+    "active": true,
+    "career": [
+      0,
+      0
+    ],
+    "seasons": {
+      "20252026": [
+        0,
+        0
+      ]
+    },
+    "vs_goalie": {}
+  },
+  {
     "id": 8483017,
     "name": "Frederic Brunet",
     "team": "BOS",
@@ -49265,6 +49387,19 @@
     "vs_goalie": {}
   },
   {
+    "id": 8483787,
+    "name": "Cole Knuble",
+    "team": "PHI",
+    "number": 54,
+    "active": true,
+    "career": [
+      0,
+      0
+    ],
+    "seasons": {},
+    "vs_goalie": {}
+  },
+  {
     "id": 8483833,
     "name": "Atley Calvert",
     "team": "PIT",
@@ -49734,19 +49869,6 @@
     "vs_goalie": {}
   },
   {
-    "id": 8484421,
-    "name": "Eric Pohlkamp",
-    "team": "SJS",
-    "number": 48,
-    "active": true,
-    "career": [
-      0,
-      0
-    ],
-    "seasons": {},
-    "vs_goalie": {}
-  },
-  {
     "id": 8484471,
     "name": "Emmitt Finnie",
     "team": "DET",
@@ -50045,19 +50167,6 @@
         0
       ]
     },
-    "vs_goalie": {}
-  },
-  {
-    "id": 8485010,
-    "name": "Gregor Biber",
-    "team": "UTA",
-    "number": 94,
-    "active": true,
-    "career": [
-      0,
-      0
-    ],
-    "seasons": {},
     "vs_goalie": {}
   },
   {
@@ -98872,75 +98981,6 @@
     }
   },
   {
-    "id": 8482125,
-    "name": "Alexander Holtz",
-    "team": "",
-    "active": false,
-    "career": [
-      0,
-      3
-    ],
-    "seasons": {
-      "20212022": [
-        0,
-        1
-      ],
-      "20222023": [
-        0,
-        0
-      ],
-      "20232024": [
-        0,
-        0
-      ],
-      "20242025": [
-        0,
-        1
-      ],
-      "20252026": [
-        0,
-        1
-      ]
-    },
-    "vs_goalie": {
-      "Scott Wedgewood": [
-        0,
-        1
-      ]
-    },
-    "vs_goalie_shots": {
-      "Scott Wedgewood": {
-        "wrist": [
-          0,
-          1
-        ]
-      }
-    },
-    "shot_types": {
-      "wrist": [
-        0,
-        3
-      ]
-    },
-    "by_round": {
-      "2": [
-        0,
-        1
-      ],
-      "5": [
-        0,
-        1
-      ],
-      "4": [
-        0,
-        1
-      ]
-    },
-    "miss_reasons": {
-      "wide-right": 1
-    }
-  },
-  {
     "id": 8482117,
     "name": "Lukas Reichel",
     "team": "",
@@ -114883,62 +114923,6 @@
     }
   },
   {
-    "id": 8479423,
-    "name": "Alexander Nylander",
-    "team": "",
-    "active": false,
-    "career": [
-      0,
-      1
-    ],
-    "seasons": {
-      "20162017": [
-        0,
-        0
-      ],
-      "20172018": [
-        0,
-        0
-      ],
-      "20182019": [
-        0,
-        0
-      ],
-      "20192020": [
-        0,
-        0
-      ],
-      "20222023": [
-        0,
-        0
-      ],
-      "20232024": [
-        0,
-        1
-      ],
-      "20242025": [
-        0,
-        0
-      ]
-    },
-    "vs_goalie": {},
-    "shot_types": {
-      "wrist": [
-        0,
-        1
-      ]
-    },
-    "by_round": {
-      "4": [
-        0,
-        1
-      ]
-    },
-    "miss_reasons": {
-      "wide-right": 1
-    }
-  },
-  {
     "id": 8477959,
     "name": "Joshua Ho-Sang",
     "team": "",
@@ -116632,6 +116616,56 @@
       ]
     },
     "vs_goalie": {},
+    "shot_types": {
+      "wrist": [
+        0,
+        1
+      ]
+    },
+    "by_round": {
+      "6": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": 8483512,
+    "name": "Matt Savoie",
+    "team": "",
+    "active": false,
+    "career": [
+      0,
+      1
+    ],
+    "seasons": {
+      "20232024": [
+        0,
+        0
+      ],
+      "20242025": [
+        0,
+        0
+      ],
+      "20252026": [
+        0,
+        1
+      ]
+    },
+    "vs_goalie": {
+      "Dustin Wolf": [
+        0,
+        1
+      ]
+    },
+    "vs_goalie_shots": {
+      "Dustin Wolf": {
+        "wrist": [
+          0,
+          1
+        ]
+      }
+    },
     "shot_types": {
       "wrist": [
         0,
