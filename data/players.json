@@ -1934,6 +1934,125 @@
     }
   },
   {
+    "id": 8476459,
+    "name": "Mika Zibanejad",
+    "team": "NYR",
+    "number": 93,
+    "active": true,
+    "career": [
+      31,
+      76
+    ],
+    "seasons": {
+      "20112012": [
+        0,
+        0
+      ],
+      "20122013": [
+        1,
+        2
+      ],
+      "20132014": [
+        3,
+        6
+      ],
+      "20142015": [
+        5,
+        11
+      ],
+      "20152016": [
+        4,
+        9
+      ],
+      "20162017": [
+        1,
+        4
+      ],
+      "20172018": [
+        3,
+        7
+      ],
+      "20182019": [
+        5,
+        11
+      ],
+      "20192020": [
+        2,
+        2
+      ],
+      "20202021": [
+        0,
+        2
+      ],
+      "20212022": [
+        3,
+        7
+      ],
+      "20222023": [
+        2,
+        7
+      ],
+      "20232024": [
+        2,
+        7
+      ],
+      "20242025": [
+        0,
+        1
+      ],
+      "20252026": [
+        0,
+        0
+      ]
+    },
+    "vs_goalie": {},
+    "shot_types": {
+      "backhand": [
+        5,
+        15
+      ],
+      "wrist": [
+        17,
+        45
+      ],
+      "snap": [
+        8,
+        14
+      ],
+      "unknown": [
+        0,
+        1
+      ],
+      "poke": [
+        1,
+        1
+      ]
+    },
+    "by_round": {
+      "4": [
+        1,
+        2
+      ],
+      "2": [
+        12,
+        38
+      ],
+      "1": [
+        13,
+        25
+      ],
+      "3": [
+        5,
+        11
+      ]
+    },
+    "miss_reasons": {
+      "wide-of-net": 7,
+      "goalpost": 2,
+      "wide-right": 1
+    }
+  },
+  {
     "id": 8474102,
     "name": "David Perron",
     "team": "DAL",
@@ -38192,52 +38311,6 @@
     }
   },
   {
-    "id": 8483455,
-    "name": "Isaac Howard",
-    "team": "EDM",
-    "number": 53,
-    "active": true,
-    "career": [
-      0,
-      1
-    ],
-    "seasons": {
-      "20252026": [
-        0,
-        1
-      ]
-    },
-    "vs_goalie": {
-      "Dustin Wolf": [
-        0,
-        1
-      ]
-    },
-    "vs_goalie_shots": {
-      "Dustin Wolf": {
-        "wrist": [
-          0,
-          1
-        ]
-      }
-    },
-    "shot_types": {
-      "wrist": [
-        0,
-        1
-      ]
-    },
-    "by_round": {
-      "5": [
-        0,
-        1
-      ]
-    },
-    "miss_reasons": {
-      "above-crossbar": 1
-    }
-  },
-  {
     "id": 8483495,
     "name": "Simon Nemec",
     "team": "CGY",
@@ -39415,64 +39488,6 @@
         0
       ],
       "20242025": [
-        0,
-        0
-      ],
-      "20252026": [
-        0,
-        0
-      ]
-    },
-    "vs_goalie": {}
-  },
-  {
-    "id": 8475752,
-    "name": "Tyler Pitlick",
-    "team": "MIN",
-    "number": 19,
-    "active": true,
-    "career": [
-      0,
-      0
-    ],
-    "seasons": {
-      "20132014": [
-        0,
-        0
-      ],
-      "20142015": [
-        0,
-        0
-      ],
-      "20162017": [
-        0,
-        0
-      ],
-      "20172018": [
-        0,
-        0
-      ],
-      "20182019": [
-        0,
-        0
-      ],
-      "20192020": [
-        0,
-        0
-      ],
-      "20202021": [
-        0,
-        0
-      ],
-      "20212022": [
-        0,
-        0
-      ],
-      "20222023": [
-        0,
-        0
-      ],
-      "20232024": [
         0,
         0
       ],
@@ -46340,32 +46355,6 @@
     "vs_goalie": {}
   },
   {
-    "id": 8481550,
-    "name": "Adam Beckman",
-    "team": "COL",
-    "number": 34,
-    "active": true,
-    "career": [
-      0,
-      0
-    ],
-    "seasons": {
-      "20212022": [
-        0,
-        0
-      ],
-      "20222023": [
-        0,
-        0
-      ],
-      "20232024": [
-        0,
-        0
-      ]
-    },
-    "vs_goalie": {}
-  },
-  {
     "id": 8481563,
     "name": "Drew Helleson",
     "team": "ANA",
@@ -47563,6 +47552,19 @@
     "vs_goalie": {}
   },
   {
+    "id": 8482194,
+    "name": "Ethan Edwards",
+    "team": "NJD",
+    "number": 73,
+    "active": true,
+    "career": [
+      0,
+      0
+    ],
+    "seasons": {},
+    "vs_goalie": {}
+  },
+  {
     "id": 8482245,
     "name": "Artem Zub",
     "team": "OTT",
@@ -47758,6 +47760,40 @@
       0
     ],
     "seasons": {},
+    "vs_goalie": {}
+  },
+  {
+    "id": 8482634,
+    "name": "Alex Steeves",
+    "team": "BOS",
+    "number": 21,
+    "active": true,
+    "career": [
+      0,
+      0
+    ],
+    "seasons": {
+      "20212022": [
+        0,
+        0
+      ],
+      "20222023": [
+        0,
+        0
+      ],
+      "20232024": [
+        0,
+        0
+      ],
+      "20242025": [
+        0,
+        0
+      ],
+      "20252026": [
+        0,
+        0
+      ]
+    },
     "vs_goalie": {}
   },
   {
@@ -48362,24 +48398,6 @@
     "vs_goalie": {}
   },
   {
-    "id": 8482953,
-    "name": "Taylor Makar",
-    "team": "COL",
-    "number": 16,
-    "active": true,
-    "career": [
-      0,
-      0
-    ],
-    "seasons": {
-      "20252026": [
-        0,
-        0
-      ]
-    },
-    "vs_goalie": {}
-  },
-  {
     "id": 8482964,
     "name": "Arber Xhekaj",
     "team": "MTL",
@@ -48402,24 +48420,6 @@
         0,
         0
       ],
-      "20252026": [
-        0,
-        0
-      ]
-    },
-    "vs_goalie": {}
-  },
-  {
-    "id": 8482993,
-    "name": "Avery Hayes",
-    "team": "PIT",
-    "number": 85,
-    "active": true,
-    "career": [
-      0,
-      0
-    ],
-    "seasons": {
       "20252026": [
         0,
         0
@@ -48456,6 +48456,40 @@
       0
     ],
     "seasons": {
+      "20232024": [
+        0,
+        0
+      ],
+      "20242025": [
+        0,
+        0
+      ],
+      "20252026": [
+        0,
+        0
+      ]
+    },
+    "vs_goalie": {}
+  },
+  {
+    "id": 8483397,
+    "name": "Marc McLaughlin",
+    "team": "NJD",
+    "number": 21,
+    "active": true,
+    "career": [
+      0,
+      0
+    ],
+    "seasons": {
+      "20212022": [
+        0,
+        0
+      ],
+      "20222023": [
+        0,
+        0
+      ],
       "20232024": [
         0,
         0
@@ -48589,6 +48623,19 @@
     "name": "Artem Duda",
     "team": "UTA",
     "number": 84,
+    "active": true,
+    "career": [
+      0,
+      0
+    ],
+    "seasons": {},
+    "vs_goalie": {}
+  },
+  {
+    "id": 8483441,
+    "name": "Quinn Finley",
+    "team": "NYI",
+    "number": null,
     "active": true,
     "career": [
       0,
@@ -49666,10 +49713,10 @@
     "vs_goalie": {}
   },
   {
-    "id": 8484236,
-    "name": "Carey Terrance",
-    "team": "NYR",
-    "number": 62,
+    "id": 8484238,
+    "name": "Anton Wahlberg",
+    "team": "ANA",
+    "number": 24,
     "active": true,
     "career": [
       0,
@@ -50136,6 +50183,19 @@
         0
       ]
     },
+    "vs_goalie": {}
+  },
+  {
+    "id": 8484834,
+    "name": "Ben Steeves",
+    "team": "NJD",
+    "number": 68,
+    "active": true,
+    "career": [
+      0,
+      0
+    ],
+    "seasons": {},
     "vs_goalie": {}
   },
   {
@@ -53050,124 +53110,6 @@
       "goalpost": 2,
       "wide-of-net": 8,
       "over-net": 1
-    }
-  },
-  {
-    "id": 8476459,
-    "name": "Mika Zibanejad",
-    "team": "",
-    "active": false,
-    "career": [
-      31,
-      76
-    ],
-    "seasons": {
-      "20112012": [
-        0,
-        0
-      ],
-      "20122013": [
-        1,
-        2
-      ],
-      "20132014": [
-        3,
-        6
-      ],
-      "20142015": [
-        5,
-        11
-      ],
-      "20152016": [
-        4,
-        9
-      ],
-      "20162017": [
-        1,
-        4
-      ],
-      "20172018": [
-        3,
-        7
-      ],
-      "20182019": [
-        5,
-        11
-      ],
-      "20192020": [
-        2,
-        2
-      ],
-      "20202021": [
-        0,
-        2
-      ],
-      "20212022": [
-        3,
-        7
-      ],
-      "20222023": [
-        2,
-        7
-      ],
-      "20232024": [
-        2,
-        7
-      ],
-      "20242025": [
-        0,
-        1
-      ],
-      "20252026": [
-        0,
-        0
-      ]
-    },
-    "vs_goalie": {},
-    "shot_types": {
-      "backhand": [
-        5,
-        15
-      ],
-      "wrist": [
-        17,
-        45
-      ],
-      "snap": [
-        8,
-        14
-      ],
-      "unknown": [
-        0,
-        1
-      ],
-      "poke": [
-        1,
-        1
-      ]
-    },
-    "by_round": {
-      "4": [
-        1,
-        2
-      ],
-      "2": [
-        12,
-        38
-      ],
-      "1": [
-        13,
-        25
-      ],
-      "3": [
-        5,
-        11
-      ]
-    },
-    "miss_reasons": {
-      "wide-of-net": 7,
-      "goalpost": 2,
-      "wide-right": 1
     }
   },
   {
@@ -116942,6 +116884,51 @@
         1,
         1
       ]
+    }
+  },
+  {
+    "id": 8483455,
+    "name": "Isaac Howard",
+    "team": "",
+    "active": false,
+    "career": [
+      0,
+      1
+    ],
+    "seasons": {
+      "20252026": [
+        0,
+        1
+      ]
+    },
+    "vs_goalie": {
+      "Dustin Wolf": [
+        0,
+        1
+      ]
+    },
+    "vs_goalie_shots": {
+      "Dustin Wolf": {
+        "wrist": [
+          0,
+          1
+        ]
+      }
+    },
+    "shot_types": {
+      "wrist": [
+        0,
+        1
+      ]
+    },
+    "by_round": {
+      "5": [
+        0,
+        1
+      ]
+    },
+    "miss_reasons": {
+      "above-crossbar": 1
     }
   },
   {
